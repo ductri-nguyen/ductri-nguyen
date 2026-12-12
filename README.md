@@ -15,7 +15,7 @@ My independent research focuses on **Visual Computing & Interactive Systems**—
 
 ### Technical Stack
 
-* **Languages:** C#, Python, C/C++
+* **Languages:** C#, Python
 * **Game Engine & Interactive Tools:** Unity (2D, UI Toolkit / UGUI, WebGL Build)
 * **Development & Research:** Windows, Visual Studio Code, Git/GitHub, LaTeX (Overleaf), Zotero
 
