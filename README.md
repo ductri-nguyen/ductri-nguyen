@@ -1,22 +1,25 @@
-### Hello, I'm Duc Tri Nguyen
+## Hello, I'm Duc Tri Nguyen
 
-Undergraduate student in **Software Engineering** at Ho Chi Minh City University of Natural Resources and Environment (**HCMUNRE**), Vietnam.
+Undergraduate student in **Software Engineering** at Ho Chi Minh City University of Natural Resources and Environment (HCMUNRE), Vietnam.
 
-My independent research focuses on **Software Security & Cyber Security**—specifically **Static Analysis (SAST)**, **Automated Fuzzing**, **Memory Safety**, and **Reproducible Security Research**.
+My independent research focuses on **Visual Computing & Interactive Systems**—specifically **Serious Games**, **Game AI**, **2D Simulation**, and **Human-Computer Interaction (HCI)**, aiming toward future doctoral research in the **Visual Computing / SUTD Game Lab** ecosystem (ISTD Pillar).
 
 ---
 
-#### Research Interests
-- **Software & Program Security:** Memory safety (C/C++), vulnerability analysis, low-level debugging
-- **Static Analysis (SAST):** AST-based detection, custom Semgrep rules, quantitative benchmark evaluation
-- **Automated Fuzzing:** Coverage-guided fuzzing (LibFuzzer, AFL++), AddressSanitizer (ASan), harness design
-- **Systems & Networking:** Linux internals, OS security, TCP/IP, reproducible tooling
+### Research Interests
 
-#### Technical Stack
-- **Languages:** C, C++ (C++17), Python, Bash
-- **Security & Analysis Tools:** GCC/Clang (ASan/UBSan), GDB, Valgrind, Cppcheck, Semgrep, Bandit, LibFuzzer, AFL++, strace, tcpdump
-- **Environment & Research:** Linux (Ubuntu / WSL2), VS Code, Git/SSH, Tmux, LaTeX (Overleaf), Zotero
+* **Serious Games & Interactive Simulation:** 2D simulation systems, educational/cognitive game mechanics, and interactive problem-solving environments
+* **Game AI & Decision Systems:** Rule-based agents, state machines, pathfinding, and adaptive difficulty behavior in 2D environments
+* **Human-Computer Interaction (HCI):** User interaction logging, gameplay telemetry analysis, and UI/UX design for interactive software
+* **Software Engineering for Games:** Modular architecture in C#, clean state management, and reproducible browser-based deployment (WebGL)
 
-#### Academic Profiles
-- **ORCID:** [0009-0001-0728-4160](https://orcid.org/0009-0001-0728-4160)
+### Technical Stack
+
+* **Languages:** C#, Python, C/C++
+* **Game Engine & Interactive Tools:** Unity (2D, UI Toolkit / UGUI, WebGL Build)
+* **Development & Research:** Windows, Visual Studio Code, Git/GitHub, LaTeX (Overleaf), Zotero
+
+### Academic Profiles
+
+* **ORCID:** [0009-0001-0728-4160](https://orcid.org/0009-0001-0728-4160)
 - **Email:** nguyentriduc666666@gmail.com
